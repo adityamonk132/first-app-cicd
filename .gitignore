@@ -1,0 +1,7 @@
+#secrets
+.env
+
+#files python makes by itself
+
+__pycache__/
+.venv/
